@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :1364: for Floccus bookmark sync browser extension -->
+<!--- highestId :1365: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Bookmarks Bar</title>
@@ -3581,6 +3581,9 @@
       </bookmark>
       <bookmark href="https://www.ebay.com/itm/128150978299?_skw=Haworth+Fern+chair&amp;itmmeta=01M8J00TY5PFAC66AGNTX9ZK6P&amp;hash=item1dd664befb:g:cfwAAeSwCwBq2oI3&amp;itmprp=enc%3AAQALAAAA8CHNgUiiE%2FjQhlDTaMiAde%2FI1U9jOlzOopuXoE5OYNkrYZ8OE83xmEAwvaWOOH%2BRWiBwfVEsVLtxi8bYuozE6vG%2F3qrA3BIiPhDhejLGSB3Tg3HO7M2sNRk6J8hFzsYOw%2FnCfuqeErIsmcZWSNfZi0hhRvy6GSyYuX34%2FoU2LBkRVLqiCdyCz6lQszHyXgxeXJTEtMyAe29AZIQy%2FLHP2AZONmBpiaAwQX%2BrQE76h2BJOO8jxrUoE5vrtvwCyQQwsHcqmcG8XjYZwg32Ffa7bA8JZurlnUbrWmtF%2BRrDTMmCYYOo7RbF1B311VizxZoSHQ%3D%3D%7Ctkp%3ABk9SR6Svg8DEaA" id="1364">
         <title>Haworth Fern | eBay</title>
+      </bookmark>
+      <bookmark href="https://www.ebay.com/itm/204078275749?_skw=Haworth+Fern+chair&amp;itmmeta=01M8J00TY5YG5PYK9CNS38B6DM&amp;hash=item2f84035ca5:g:O1oAAOSwLQVjCX1Z&amp;itmprp=enc%3AAQALAAAA0CHNgUiiE%2FjQhlDTaMiAde%2BFb78BUftuDMctfXgL8fRdyoXoNXRXE2U%2FtrQ3GtWdyj3aZHjLsXFS9r0xLVS42VgtlO7Yqwwzu8iqtID7c1NVWx7fvPZ1FXZd9Y%2B2v%2FTQyrRncyvMzsOIZzsPg6L2Twe0PxuLwFODaqq3XNiZuVe9s1DUUQnK3faKZ5t0ybmDWj3DsG65ZfkcJVV6x%2BU2a4YEdd4H0ScOFIR4o2RymJg8gJ9CpBFy9UDS16D55RFJ7TpH5P9snErzelk2I5rVa%2B4%3D%7Ctkp%3ABk9SR6Svg8DEaA" id="1365">
+        <title> Haworth Fern Office Chair - Local pickup in AZ only! | eBay</title>
       </bookmark>
     </folder>
     <folder id="837">
