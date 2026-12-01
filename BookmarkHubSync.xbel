@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :1365: for Floccus bookmark sync browser extension -->
+<!--- highestId :1366: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Bookmarks Bar</title>
@@ -3578,6 +3578,9 @@
       </bookmark>
       <bookmark href="https://shop.lcsign.com/pages/custom-neon-design" id="1328">
         <title>Unique LED Neon Sign | LC SIGN SHOP</title>
+      </bookmark>
+      <bookmark href="https://buyinstaseal.com/" id="1366">
+        <title>Keep Food Fresh Longer with InstaSeal&apos;s Smart Seal Technology</title>
       </bookmark>
     </folder>
     <folder id="837">
