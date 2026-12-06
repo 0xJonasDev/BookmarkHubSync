@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :1366: for Floccus bookmark sync browser extension -->
+<!--- highestId :1367: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Bookmarks Bar</title>
@@ -226,6 +226,9 @@
         </bookmark>
         <bookmark href="https://www.samsbeauty.com/" id="1277">
           <title>Synthetic Hair | Sams Beauty</title>
+        </bookmark>
+        <bookmark href="https://www.cancerguard.com/?utm_source=google&amp;utm_medium=cpc&amp;utm_campaign=YR~26_BR~ES_PR~CANCERGUARD_CU~DTC_KT~COM_KC~CONQUESTING_SCT~SEMGOOG_SMT~MUL&amp;utm_id=23048873686&amp;utm_content=202927829713&amp;utm_term=caris+detect&amp;utm_aud=e&amp;gclsrc=aw.ds&amp;gad_source=1&amp;gad_campaignid=23048873686&amp;gbraid=0AAAABBYaYz5y_wEUyaNHTlczaTSWh5Frs&amp;gclid=EAIaIQobChMIyc7ruuy9mAMViCZECB1VrCDbEAAYASAAEgJZEvD_BwE" id="1367">
+          <title>Cancerguard® Multi-Cancer Detection Test | Blood-Based Multi-Cancer Detection Test for Patients</title>
         </bookmark>
       </folder>
       <folder id="1081">
