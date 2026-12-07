@@ -3454,30 +3454,6 @@
   </folder>
   <folder id="1092">
     <title>Name Change</title>
-    <bookmark href="https://selfhelp.courts.ca.gov/name-change/name-child-one-parent/file?utm_source=chatgpt.com" id="1106">
-      <title>Self Help Guide</title>
-    </bookmark>
-    <bookmark href="https://selfhelp.lacourt.org/" id="1181">
-      <title>Self-Help Center | LA Superior Court</title>
-    </bookmark>
-    <bookmark href="https://www.lacourt.ca.gov/pages/lp/efiling/cp/e-filing-service-providers" id="1240">
-      <title>Approved Electronic Filing Service Providers | Superior Court of LA County</title>
-    </bookmark>
-    <folder id="1343">
-      <title>Appeal Court Order</title>
-      <bookmark href="https://appellatecases.courtinfo.ca.gov/search.cfm?dist=2" id="1344">
-        <title>Appellate Court Case Information | Case Search</title>
-      </bookmark>
-      <bookmark href="https://courts.ca.gov/system/files?file=2025-07/app001info.pdf" id="1345">
-        <title>APP-001-INFO on Appeal for Unlimited Civil Cases</title>
-      </bookmark>
-      <bookmark href="https://selfhelp.courts.ca.gov/appeals/steps" id="1346">
-        <title>How to appeal your case | Self Help Guide</title>
-      </bookmark>
-      <bookmark href="https://selfhelp.courts.ca.gov/appeals/step-3-designating-record" id="1347">
-        <title>Designating the record | Self Help Guide</title>
-      </bookmark>
-    </folder>
     <folder id="1348">
       <title>Parentage &amp; Custody</title>
       <bookmark href="https://selfhelp.courts.ca.gov/VDOP" id="1349">
@@ -3496,6 +3472,15 @@
         <title>Court Access Portal - CSS</title>
       </bookmark>
     </folder>
+    <bookmark href="https://selfhelp.courts.ca.gov/name-change/name-child-one-parent/file?utm_source=chatgpt.com" id="1106">
+      <title>Self Help Guide</title>
+    </bookmark>
+    <bookmark href="https://selfhelp.lacourt.org/" id="1181">
+      <title>Self-Help Center | LA Superior Court</title>
+    </bookmark>
+    <bookmark href="https://www.lacourt.ca.gov/pages/lp/efiling/cp/e-filing-service-providers" id="1240">
+      <title>Approved Electronic Filing Service Providers | Superior Court of LA County</title>
+    </bookmark>
     <bookmark href="https://portal-lasc.journaltech.com/public-portal/?q=Home" id="1354">
       <title>Journal Tech Court Portal | Los Angeles Superior Court</title>
     </bookmark>
