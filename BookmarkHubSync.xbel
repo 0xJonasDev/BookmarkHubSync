@@ -102,15 +102,6 @@
     </folder>
     <folder id="930">
       <title>Family</title>
-      <bookmark href="https://familylink.google.com/member/1/controls" id="1055">
-        <title>Family Link</title>
-      </bookmark>
-      <bookmark href="https://myaccount.google.com/family/details?utm_source=googleaccount&amp;utm_medium=default" id="1054">
-        <title>Your Family on Google</title>
-      </bookmark>
-      <bookmark href="https://proton.me/blog/born-private" id="1244">
-        <title>Born Private: Reserve child’s first email address | By Proton</title>
-      </bookmark>
       <folder id="1080">
         <title>Emerie</title>
         <folder id="1183">
@@ -300,6 +291,15 @@
           <title>HerBreakthroughPrayer™ | Blessing C. Jonas | Youtube</title>
         </bookmark>
       </folder>
+      <bookmark href="https://familylink.google.com/member/1/controls" id="1055">
+        <title>Family Link</title>
+      </bookmark>
+      <bookmark href="https://myaccount.google.com/family/details?utm_source=googleaccount&amp;utm_medium=default" id="1054">
+        <title>Your Family on Google</title>
+      </bookmark>
+      <bookmark href="https://proton.me/blog/born-private" id="1244">
+        <title>Born Private: Reserve child’s first email address | By Proton</title>
+      </bookmark>
     </folder>
     <folder id="16">
       <title>Finance</title>
