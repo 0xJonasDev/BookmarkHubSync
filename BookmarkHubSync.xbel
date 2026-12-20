@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :1371: for Floccus bookmark sync browser extension -->
+<!--- highestId :1372: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Bookmarks Bar</title>
@@ -3557,6 +3557,9 @@
       </bookmark>
       <bookmark href="https://www.etsy.com/ca/listing/1904012121/womens-handmade-palazzo-cut-denim-jeans?ls=s&amp;ga_order=most_relevant&amp;ga_search_type=all&amp;ga_view_type=gallery&amp;ga_search_query=patched+jeans&amp;ref=sr_gallery-1-10&amp;sr_prefetch=1&amp;pf_from=search&amp;pro=1&amp;sca=1&amp;content_source=06b77435-15f0-4ab5-9ae7-adff5044d0a0%253ALT687d3ec269d7696f4da8bfd09de086c127d276cc&amp;organic_search_click=1&amp;logging_key=06b77435-15f0-4ab5-9ae7-adff5044d0a0%3ALT687d3ec269d7696f4da8bfd09de086c127d276cc" id="1371">
         <title>Boho Floral Embroidered Wide Leg Jeans High Waist Baggy Denim Pants - Etsy Canada</title>
+      </bookmark>
+      <bookmark href="https://us.thebodyshop.com/?geopro_redirect=popup&amp;geopro_from=www.thebodyshop.com" id="1372">
+        <title>The Body Shop® | Official Website - Cruelty-Free Bath, Body, Skincare</title>
       </bookmark>
     </folder>
     <folder id="837">
