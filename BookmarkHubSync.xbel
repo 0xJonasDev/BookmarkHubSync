@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :1368: for Floccus bookmark sync browser extension -->
+<!--- highestId :1371: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Bookmarks Bar</title>
@@ -3549,6 +3549,15 @@
     </folder>
     <folder id="1368">
       <title>Emerie&apos;s Cart</title>
+      <bookmark href="https://www.etsy.com/ca/listing/4530600111/boho-floral-embroidered-flare-jeans-y2k?ls=a&amp;ref=listing_page_ad_row-2&amp;sr_prefetch=0&amp;pf_from=listing&amp;pro=1&amp;plkey=EuV3HGPD2TRKXgjIqIEdT5VAUe47%3ALT35e43b3fc9a92af5175421ce7826eb77ba41ed07&amp;listing_id=4530600111&amp;listing_slug=boho-floral-embroidered-flare-jeans-y2k" id="1369">
+        <title>Boho Floral Embroidered Flare Jeans – Y2K Wide Leg Denim Bell Bottoms - Etsy Canada</title>
+      </bookmark>
+      <bookmark href="https://www.etsy.com/ca/listing/4599554504/star-patch-wide-leg-jeans-distressed?ls=s&amp;ga_order=most_relevant&amp;ga_search_type=all&amp;ga_view_type=gallery&amp;ga_search_query=patched+jeans&amp;ref=sr_gallery-1-12&amp;sr_prefetch=1&amp;pf_from=search&amp;pro=1&amp;frs=1&amp;cns=1&amp;content_source=06b77435-15f0-4ab5-9ae7-adff5044d0a0%253ALT950446e4705ce70cf42d53318e7f4ce3d517ed30&amp;organic_search_click=1&amp;logging_key=06b77435-15f0-4ab5-9ae7-adff5044d0a0%3ALT950446e4705ce70cf42d53318e7f4ce3d517ed30" id="1370">
+        <title>Star Patch Wide Leg Jeans - Distressed Star Applique Baggy Denim - Boho Palazzo Jeans -vintage Wash Women’s Jeans - Etsy Canada</title>
+      </bookmark>
+      <bookmark href="https://www.etsy.com/ca/listing/1904012121/womens-handmade-palazzo-cut-denim-jeans?ls=s&amp;ga_order=most_relevant&amp;ga_search_type=all&amp;ga_view_type=gallery&amp;ga_search_query=patched+jeans&amp;ref=sr_gallery-1-10&amp;sr_prefetch=1&amp;pf_from=search&amp;pro=1&amp;sca=1&amp;content_source=06b77435-15f0-4ab5-9ae7-adff5044d0a0%253ALT687d3ec269d7696f4da8bfd09de086c127d276cc&amp;organic_search_click=1&amp;logging_key=06b77435-15f0-4ab5-9ae7-adff5044d0a0%3ALT687d3ec269d7696f4da8bfd09de086c127d276cc" id="1371">
+        <title>Boho Floral Embroidered Wide Leg Jeans High Waist Baggy Denim Pants - Etsy Canada</title>
+      </bookmark>
     </folder>
     <folder id="837">
       <title>Catalogue</title>
