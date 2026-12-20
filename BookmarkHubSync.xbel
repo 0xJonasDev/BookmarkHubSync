@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
 <xbel version="1.0">
-<!--- highestId :1372: for Floccus bookmark sync browser extension -->
+<!--- highestId :1373: for Floccus bookmark sync browser extension -->
 
 <folder id="1">
   <title>Bookmarks Bar</title>
@@ -3560,6 +3560,9 @@
       </bookmark>
       <bookmark href="https://us.thebodyshop.com/?geopro_redirect=popup&amp;geopro_from=www.thebodyshop.com" id="1372">
         <title>The Body Shop® | Official Website - Cruelty-Free Bath, Body, Skincare</title>
+      </bookmark>
+      <bookmark href="https://www.amazon.com/QIYVLOS-Organizer-Multi-Functional-Organizers-Compartments/dp/B0CJMDVVV2/ref=sr_1_6?crid=304ZW8UB28XW2&amp;dib=eyJ2IjoiMSJ9.Ooj6qkXSe3z5Ta84dul7HIQRdLoVSQwNW4euE5yKe-Zdx_cg-45uMIuRBbP8-i5mrLKqExMJtVZd-nKZ6QqBKBRXra1jLuWfhLj-6z7QXbWbl6bK6yGcTb_Usp3Bp0nlwwK2FpdZvlrsy0DGbvhQ-rhLzb0nO1WBmsLIaXCWnfaDVOOyRSn-ztPm6HQPa79_SZ0ah7OSK0UiF15CWjN3Dn2h2yY0V4X5Dq1yZvQvEj6OiXK29tp1Q7GHENxYI9yS-AFwBO0hUjI7OjiJQc68_nJf87svudu2CR-qyJE3qqs.UPo1AY_aoxf0V1UgMEy7I8og34eZJZ7KVdIejCThylY&amp;dib_tag=se&amp;keywords=QIYVLOS%2BDesk%2BOrganizer%2Bwith%2B3%2BDrawer%2C%2BMulti-Functional%2BPencil%2BPen%2BHolder%2Bfor%2BDesk%2C%2BDesk%2BOrganizers%2Band%2BStorage%2Bwith%2B8%2BCompartments%2C%2BDesktop%2BOrganizer%2Bfor%2BOffice%2BHome%2BArt%2BSupplies%2B(White)&amp;nsdOptOutParam=true&amp;qid=1797798550&amp;sprefix=%2Caps%2C794&amp;sr=8-6&amp;th=1" id="1373">
+        <title>Amazon.com : QIYVLOS Desk Organizer with 3 Drawer, Multi-Functional Pencil Pen Holder for Desk, Desk Organizers and Storage with 8 Compartments, Desktop Organizer for Office Home Art Supplies (White) : Office Products</title>
       </bookmark>
     </folder>
     <folder id="837">
